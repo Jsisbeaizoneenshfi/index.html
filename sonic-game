@@ -1,0 +1,22 @@
+sonic-game/
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sonic Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="score">Pontuação: 0 | Vidas: 3</h1>
+  <div id="game">
+    <img id="sonic" src="assets/sonic.png" alt="Sonic">
+    <img class="obstacle" src="assets/obstacle.png" alt="Obstáculo">
+    <img class="ring" src="assets/ring.png" alt="Anel">
+  </div>
+  <audio autoplay loop>
+    <source src="assets/sonic_theme.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
+
